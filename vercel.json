@@ -11,6 +11,10 @@
     {
       "source": "/openspotify/:id",
       "destination": "/api/openspotify?id=:id"
+    },
+    {
+      "source": "/mcp",
+      "destination": "/api/mcp"
     }
   ]
 }
